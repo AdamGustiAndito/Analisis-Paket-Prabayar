@@ -18,8 +18,9 @@ Proyek ini bertujuan menganalisis perilaku penggunaan layanan telekomunikasi dan
 5. Kesimpulan & Rekomendasi Bisnis ✅
 
 📂 File Repository
-📁 [Dataset]() → Dataset Megaline (megaline_calls.csv, megaline_internet.csv, megaline_messages.csv, megaline_plans.csv, megaline_users.csv)
-📁 [Notebook]() → Jupyter Notebook berisi kode pemrograman, visualisasi, dan penjelasan analisis
+📁 [Dataset](https://github.com/AdamGustiAndito/Analisis-Paket-Prabayar/blob/main/megaline_calls.csv) → Dataset Megaline (megaline_calls.csv, megaline_internet.csv, megaline_messages.csv, megaline_plans.csv, megaline_users.csv)
+
+📁 [Notebook](https://github.com/AdamGustiAndito/Analisis-Paket-Prabayar/blob/main/Prepaid%20Plan%20Analysis.ipynb) → Jupyter Notebook berisi kode pemrograman, visualisasi, dan penjelasan analisis
 
 📌 Teknologi yang Digunakan
 - Python (Pandas, NumPy, Matplotlib, Seaborn, SciPy)
